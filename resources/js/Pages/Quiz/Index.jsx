@@ -45,21 +45,21 @@ export default function Index({ quizzes }) {
                     )}
 
                     <div className="grid gap-4 sm:grid-cols-3">
-                        <div className="rounded-lg border bg-background p-4 shadow-sm">
+                        <div className="rounded-lg border border-border/30 bg-background p-4 shadow-sm">
                             <div className="flex items-center justify-between">
                                 <p className="text-sm text-muted-foreground">Active quizzes</p>
                                 <BadgeCheck className="size-4 text-muted-foreground" />
                             </div>
                             <p className="mt-2 text-3xl font-semibold">{quizzes.length}</p>
                         </div>
-                        <div className="rounded-lg border bg-background p-4 shadow-sm">
+                        <div className="rounded-lg border border-border/30 bg-background p-4 shadow-sm">
                             <div className="flex items-center justify-between">
                                 <p className="text-sm text-muted-foreground">Questions</p>
                                 <HelpCircle className="size-4 text-muted-foreground" />
                             </div>
                             <p className="mt-2 text-3xl font-semibold">{totalQuestions}</p>
                         </div>
-                        <div className="rounded-lg border bg-background p-4 shadow-sm">
+                        <div className="rounded-lg border border-border/30 bg-background p-4 shadow-sm">
                             <div className="flex items-center justify-between">
                                 <p className="text-sm text-muted-foreground">Total points</p>
                                 <Trophy className="size-4 text-muted-foreground" />
@@ -68,7 +68,7 @@ export default function Index({ quizzes }) {
                         </div>
                     </div>
 
-                    <div className="overflow-hidden rounded-lg border bg-background shadow-sm">
+                    <div className="overflow-hidden rounded-lg border border-border/30 bg-background shadow-sm">
                         <QuizTable quizzes={quizzes} />
                     </div>
                 </div>

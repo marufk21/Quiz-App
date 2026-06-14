@@ -32,7 +32,7 @@ export default function Show({ quiz }) {
             <div className="py-12">
                 <div className="mx-auto max-w-3xl sm:px-6 lg:px-8 space-y-6">
                     {/* Quiz Info Card */}
-                    <Card>
+                    <Card className="p-6 gap-4">
                         <CardHeader>
                             <CardTitle>{quiz.title}</CardTitle>
                             {quiz.description && (

@@ -12,7 +12,7 @@ export default function ScoreCard({
     const filled = (percentage / 100) * circumference;
 
     return (
-        <Card className="text-center">
+        <Card className="p-6 gap-4 text-center">
             <CardHeader>
                 <CardTitle>{label}</CardTitle>
             </CardHeader>

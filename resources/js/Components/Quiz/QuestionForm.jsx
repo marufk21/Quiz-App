@@ -49,7 +49,7 @@ export default function QuestionForm({
     const qErrors = errors[`questions.${index}`] || {};
 
     return (
-        <Card size="sm">
+        <Card className="p-6 gap-4">
             <CardHeader>
                 <div className="flex items-center justify-between">
                     <CardTitle>Question {index + 1}</CardTitle>

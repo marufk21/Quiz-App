@@ -55,9 +55,7 @@ export default function Welcome({ auth }) {
                             href="/"
                             className="flex items-center gap-2 font-bold text-xl tracking-tight"
                         >
-                            <span className="flex size-8 items-center justify-center rounded-lg bg-primary text-primary-foreground text-sm font-bold">
-                                Q
-                            </span>
+                           
                             Quiz App
                         </Link>
 
@@ -212,7 +210,7 @@ export default function Welcome({ auth }) {
                             <h2 className="text-3xl font-bold tracking-tight text-primary-foreground sm:text-4xl">
                                 Ready to start creating quizzes?
                             </h2>
-                            <p className="mx-auto mt-4 max-w-xl text-lg text-primary-foreground/80">
+                            <p className="mx-auto mt-4 max-w-xl text-lg text-primary-foreground">
                                 Join now and create your first quiz in minutes.
                                 It's free and always will be.
                             </p>

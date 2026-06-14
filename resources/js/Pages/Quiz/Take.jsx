@@ -83,7 +83,7 @@ export default function Take({ quizAttempt }) {
 
             <div className="py-8">
                 <div className="mx-auto max-w-3xl space-y-6 px-4 sm:px-6 lg:px-8">
-                    <Card className="sticky top-4 z-10 shadow-sm">
+                    <Card className="p-6 gap-4 shadow-sm">
                         <CardContent className="py-4">
                             <div className="flex items-center justify-between text-sm">
                                 <span className="text-muted-foreground">
@@ -133,7 +133,7 @@ export default function Take({ quizAttempt }) {
                         </Alert>
                     )}
 
-                    <div className="sticky bottom-0 -mx-4 border-t bg-background/95 px-4 py-4 backdrop-blur sm:mx-0 sm:rounded-lg sm:border sm:shadow-sm">
+                    <div className="-mx-4 bg-background/95 px-4 py-4 backdrop-blur sm:mx-0 sm:rounded-lg sm:shadow-sm">
                         <Button
                             className="w-full sm:w-auto"
                             size="lg"

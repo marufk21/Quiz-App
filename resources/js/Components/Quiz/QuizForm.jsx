@@ -4,7 +4,7 @@ import { Label } from '@/Components/ui/label';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/Components/ui/card';
 export default function QuizForm({ data, setData, errors }) {
     return (
-        <Card>
+        <Card className="p-6 gap-4">
             <CardHeader>
                 <CardTitle>Quiz Details</CardTitle>
                 <CardDescription>

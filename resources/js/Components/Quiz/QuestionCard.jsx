@@ -17,7 +17,7 @@ export default function QuestionCard({
     const isWrong = selectedOptionId && !isCorrect;
 
     return (
-        <Card size="sm" className="shadow-sm">
+        <Card className="p-6 gap-4 shadow-sm">
             <CardHeader>
                 <div className="flex items-start justify-between gap-3">
                     <CardTitle className="text-base font-medium">
@@ -39,8 +39,7 @@ export default function QuestionCard({
                             <label
                                 key={option.id}
                                 className={cn(
-                                    'flex cursor-pointer items-center gap-3 rounded-lg border p-3 transition-colors hover:bg-muted/50',
-                                    option.id === selectedOptionId && 'border-primary bg-primary/5',
+                                    'flex cursor-pointer items-center gap-4 rounded-lg px-4 py-3 transition-colors hover:bg-muted/50',
                                     disabled && 'cursor-not-allowed opacity-60'
                                 )}
                             >
@@ -59,17 +58,16 @@ export default function QuestionCard({
                                 <div
                                     key={option.id}
                                     className={cn(
-                                        'flex items-center gap-3 rounded-lg border p-3 text-sm',
-                                        isSelected && !isReviewMode && 'border-primary bg-primary/5',
-                                        isReviewMode && isCorrectOption && 'border-green-500 bg-green-50 dark:bg-green-950/20',
-                                        isReviewMode && isSelected && !isCorrectOption && 'border-red-500 bg-red-50 dark:bg-red-950/20'
+                                        'flex items-center gap-4 rounded-lg px-4 py-3 text-sm',
+                                        isReviewMode && isCorrectOption && 'bg-green-50 dark:bg-green-950/20',
+                                        isReviewMode && isSelected && !isCorrectOption && 'bg-red-50 dark:bg-red-950/20'
                                     )}
                                 >
                                     <div
                                         className={cn(
-                                            'flex h-4 w-4 shrink-0 items-center justify-center rounded-full border',
-                                            isSelected && 'border-primary bg-primary',
-                                            !isSelected && 'border-input'
+                                            'flex h-4 w-4 shrink-0 items-center justify-center rounded-full',
+                                            isSelected && 'bg-primary',
+                                            !isSelected && 'border-2 border-muted-foreground/30'
                                         )}
                                     >
                                         {isSelected && (

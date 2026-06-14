@@ -9,7 +9,7 @@ export default function ResultSummary({ attempt }) {
     const passageRate = attempt.passing_score ?? attempt.quiz?.passing_score ?? 70;
 
     return (
-        <Card>
+        <Card className="p-6 gap-4">
             <CardHeader>
                 <div className="flex items-center justify-between">
                     <CardTitle>{attempt.quiz?.title ?? 'Quiz Results'}</CardTitle>
